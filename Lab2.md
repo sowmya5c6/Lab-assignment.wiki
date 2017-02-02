@@ -41,6 +41,11 @@ After logged in user is directed to home page and then he check for the directio
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab2/Documentation/map.png)
 
+We can also see there is autosearch option implemented.
+
+![](https://github.com/sowmya5c6/sowmyasample/blob/master/source/autosearch.png)
+
+
 * Question 4:I have checked the quality of the javascript code using the jslint.
 
-
+![](https://github.com/sowmya5c6/sowmyasample/blob/master/source/jslint.png)
