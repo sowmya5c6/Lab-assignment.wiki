@@ -1,6 +1,6 @@
-### ## sowmya yalamanchili
+**sowmya yalamanchili**
 
-### ## class id:91
+**class id:91**
 
 # CS5551 Advanced Software Engineering LAB
 
@@ -32,15 +32,19 @@ The below screenshot shows the Cardboard App: 360 Video Viewer application descr
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-222932.png)
 
+
+
 The screenshot contains the detailed description of the roller coaster and a 360 degree video and the the progress bar which shows the time frame for the video and mute option.
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-222957.png)
+
 
 The below screenshot describes the various actions need to be performed on the video like we can pause the video and mute and unmute the video.
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-223015.png)
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-223020.png)
+
 
 The below screenshots shows the cardboard view of the video.
 
@@ -51,6 +55,10 @@ The below screenshots shows the cardboard view of the video.
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-223128.png)
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/VR%20Video/Screenshot_20170301-223135.png)
+
+
+***
+
 
 **Treasure hunt and Input handling:**
 
@@ -64,6 +72,7 @@ The below screenshot indicates the treasure hunt game.The frame is divided in to
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/TreasureHunt/WhatsApp%20Image%202017-03-02%20at%202.37.56%20AM.jpeg)
 
+
 When the user clicks on the object the color of the object will be changed.
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/TreasureHunt/WhatsApp%20Image%202017-03-02%20at%202.37.24%20AM.jpeg)
@@ -73,6 +82,10 @@ When the user clicks on the object the color of the object will be changed.
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/TreasureHunt/WhatsApp%20Image%202017-03-02%20at%202.38.05%20AM.jpeg)
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab6/documentation/TreasureHunt/WhatsApp%20Image%202017-03-02%20at%202.38.23%20AM.jpeg)
+
+
+***
+
 
 
 **Smart Watch:**
