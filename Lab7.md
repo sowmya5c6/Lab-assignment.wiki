@@ -66,7 +66,7 @@ In the Home page 3 buttons will be there we need to enter the text to display th
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab7/Documentation/kansas.png)
 
-After clicking try another search button the search tex field will be refreshed.
+After clicking try another search button the search text field will be refreshed.
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab7/Documentation/home.png)
 
