@@ -2,9 +2,9 @@
 
 ### class id:91
 
-# # CS5551 Advanced Software Engineering LAB
+ # CS5551 Advanced Software Engineering LAB
 
-## ASSIGNMENT #8Lab
+## ASSIGNMENT #8 Lab
 
 
 ***
@@ -18,9 +18,13 @@ The main aim of this tutorial is to use a cordova plugin.We need to analyze the 
 Feature highlights
 
 Grades web page based on one of three predefined ruleset or a user-defined ruleset;
+
 It offers suggestions for improving the page's performance;
+
 Summarizes the page's components;
+
 Displays statistics about the page;
+
 Provides tools for performance analysis, including Smush.it™ and JSLint.
 
 ***
