@@ -92,3 +92,16 @@ A user can also update the record
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab10/Documentation/Screenshot%20(181).png)
 
 ![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab10/Documentation/Screenshot%20(182).png)
+
+This is the deployment pages in the the AWS Amazon web Service.
+
+![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab10/Documentation/2.jpg)
+
+![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab10/Documentation/1.jpg)
+
+![](https://github.com/sowmya5c6/Lab-assignment/blob/master/Lab10/Documentation/3.jpg)
+
+**Amazon Hosted Link:**
+
+http://sample-env-3.8v5evqha3c.us-west-2.elasticbeanstalk.com/
+
